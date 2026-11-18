@@ -1,12 +1,7 @@
-# Agent Guidance
+# Website
 
-If this checkout is inside the EnclaveCode workspace, also read `../AGENTS.md`.
+In the EnclaveCode workspace, follow the [workspace guidance](../AGENTS.md).
 
-Before changing the website, read:
-- `agent-guides/rules/tailwind-css.md`
-- `agent-guides/rules/design-system.md`
-
-When writing or editing blog posts, also read:
-- `agent-guides/rules/blog-posts.md`
-
-After changing Tailwind classes in HTML or Markdown, rebuild `assets/css/output.css` with `npm run build:css`.
+- For layouts, components, styles or theme changes, use the [visual system](agent-guides/rules/design-system.md).
+- For Tailwind inputs or class changes in HTML or Markdown, follow the [CSS build procedure](agent-guides/rules/tailwind-css.md).
+- For blog content, use the [editorial guide](agent-guides/rules/blog-posts.md). The scheduled publishing task must also follow the [automation policy](agent-guides/rules/blog-automation.md).

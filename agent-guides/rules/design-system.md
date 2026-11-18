@@ -15,7 +15,7 @@ Keep dynamically assembled component variants in the Tailwind `safelist`; the sc
 
 Use the shared `container-site`, `card`, heading and text classes for new marketing sections. Use `wide: true` in a marketing page's frontmatter; ordinary document pages use the reading-width wrapper. Blog posts have their own shared reading layout.
 
-After changing component CSS or template classes, run `npm run build:css`, then build Jekyll. Keep `assets/css/output.css` in sync. Check the homepage, pricing, blog index, a blog post and a document page at desktop and mobile widths when editing shared styles.
+After changing component CSS or template classes, follow the [CSS build procedure](tailwind-css.md), then build Jekyll. Check the homepage, pricing, blog index, a blog post and a document page at desktop and mobile widths when editing shared styles.
 
 Local preview instructions and the component reference are in `_design-preview/REFRESH.md`. Preview sources, saved builds and screenshot provenance stay outside Jekyll's production output. Keep generated examples and sample conversations distinguishable from real customer content.
 
